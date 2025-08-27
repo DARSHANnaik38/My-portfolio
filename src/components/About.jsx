@@ -1,10 +1,10 @@
+import { motion } from "framer-motion";
 import React from "react";
 import Tilt from "react-parallax-tilt";
-import { motion } from "framer-motion";
+
 import { styles } from "../styles";
 import { services } from "../constants";
 import { fadeIn, textVariant } from "../utils/motion";
-import { div } from "framer-motion/client";
 import { SectionWrapper } from "../hoc";
 
 const ServiceCard = ({ index, title, icon }) => {
@@ -40,7 +40,7 @@ const ServiceCard = ({ index, title, icon }) => {
   );
 };
 
-const About = () => {
+export const About = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
@@ -51,12 +51,13 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[14px] sm:text-[17px] max-w-3xl sm:leading-[30px] leading-1"
       >
-        Hi, I’m Swastik Yadav — a passionate Frontend / Full Stack Developer
-        with hands-on experience in building modern, responsive web applications
-        using technologies like React.js, Tailwind CSS, Node.js, and MongoDB.
-        I’ve worked on real-world freelance projects and participated in
-        hackathons like ReImagine, where I pushed my creativity and technical
-        skills to the next level.
+        Hi, I’m Darshan Ganesh Naik — a passionate Backend Developer skilled in
+        building scalable, secure, and high-performance applications using Java
+        and Spring Boot. Experienced in integrating Large Language Model (LLM)
+        APIs into backend systems with Retrieval-Augmented Generation (RAG)
+        pipelines, vector databases, and prompt engineering. Passionate about
+        developing microservices, REST APIs, and AI-powered applications that
+        deliver intelligent, production-ready solutions
       </motion.p>
       <div className="mt-20 flex  flex-wrap gap-10">
         {services.map((service, index) => (
@@ -66,5 +67,3 @@ const About = () => {
     </>
   );
 };
-
-export default SectionWrapper(About, "about");

@@ -3,7 +3,6 @@ import React from "react";
 import { BallCanvas } from "./canvas";
 import { technologies } from "../constants";
 import { styles } from "../styles";
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 

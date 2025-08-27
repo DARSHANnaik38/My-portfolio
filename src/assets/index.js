@@ -1,5 +1,10 @@
 const logo =
   "https://ik.imagekit.io/bqzlidc77g/my%20portfolio/Swastik_Yadav_logo.png?updatedAt=1750349700579";
+const spring = logo;
+const mysql = logo;
+const aiassistant = "https://ik.imagekit.io/bqzlidc77g/my%20portfolio/aiassistant.png";
+const java = logo;
+const resume = "https://ik.imagekit.io/bqzlidc77g/my%20portfolio/resume.png";
 const backend =
   "https://ik.imagekit.io/bqzlidc77g/my%20portfolio/backend.png?updatedAt=1749961127387";
 const creator =
@@ -88,4 +93,9 @@ export {
   macbookpro,
   falverra,
   tripguide,
+  spring,
+  mysql,
+  aiassistant,
+  java,
+  resume,
 };

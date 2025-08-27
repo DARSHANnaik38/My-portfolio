@@ -18,7 +18,7 @@ const Earth = () => {
     <mesh>
       <ambientLight intensity={0.5} />
       <directionalLight position={[5, 5, 5]} intensity={1} />
-      <primitive object={earth.scene} scale={2.5} position-y={0} rotation-y = {0} />
+  <primitive object={earth.scene} scale={4.2} position-y={0} rotation-y={0} />
     </mesh>
   );
 };

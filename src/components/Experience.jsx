@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+
 import { styles } from "../styles";
 import { textVariant } from "../utils/motion";
 import { SectionWrapper } from "../hoc";
@@ -52,7 +53,7 @@ const ExperienceCard = ({ experience }) => (
   </VerticalTimelineElement>
 );
 
-const Experience = () => {
+export const Experience = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
@@ -70,4 +71,4 @@ const Experience = () => {
   );
 };
 
-export default SectionWrapper(Experience, "work");
+

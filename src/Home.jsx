@@ -1,11 +1,11 @@
 import React from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import About from "./components/About";
-import Experience from "./components/Experience";
+import AboutSection from "./components/AboutSection";
+import AchievementsSection from "./components/AchievementsSection";
 import Tech from "./components/Tech";
 import Works from "./components/Works";
-import Contact from "./components/Contact";
+import ContactSection from "./components/ContactSection";
 import { StarsCanvas } from "./components/canvas";
 
 const Home = () => {
@@ -15,12 +15,12 @@ const Home = () => {
         <Navbar />
         <Hero />
       </div>
-      <About />
-      <Experience />
+  <AboutSection />
+  <AchievementsSection />
       <Tech />
       <Works />
       <div className="relative z-0">
-        <Contact />
+    <ContactSection />
         <StarsCanvas />
       </div>
     </div>

@@ -2,27 +2,19 @@ import {
   mobile,
   backend,
   creator,
-  web,
   javascript,
-  typescript,
+  spring,
   html,
   css,
   reactjs,
-  redux,
-  tailwind,
   nodejs,
   mongodb,
   git,
-  figma,
-  docker,
-  meta,
+  mysql,
   freelance,
-  shopify,
+  java,
   sheryians,
-  macbookpro,
   falverra,
-  tripguide,
-  threejs,
 } from "../assets";
 
 export const navLinks = [
@@ -31,8 +23,8 @@ export const navLinks = [
     title: "About",
   },
   {
-    id: "work",
-    title: "experience",
+    id: "achievements",
+    title: "Achievements",
   },
 
   {
@@ -48,19 +40,19 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
     title: "React Developer",
     icon: mobile,
+  },
+  {
+    title: "AI Powered Application Developer",
+    icon: creator,
   },
   {
     title: "Backend Developer",
     icon: backend,
   },
   {
-    title: "MERN Stack",
+    title: "Java Stack",
     icon: creator,
   },
 ];
@@ -70,14 +62,7 @@ const technologies = [
     name: "React JS",
     icon: reactjs,
   },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
+  
   {
     name: "JavaScript",
     icon: javascript,
@@ -98,8 +83,8 @@ const technologies = [
   },
 
   {
-    name: "Redux Toolkit",
-    icon: redux,
+    name: "Java",
+    icon: java,
   },
 
   {
@@ -112,8 +97,12 @@ const technologies = [
     icon: git,
   },
   {
-    name: "figma",
-    icon: figma,
+    name: "MySQL",
+    icon: mysql,
+  },
+  {
+    name: "Spring Boot",
+    icon: spring,
   },
 ];
 
@@ -175,72 +164,85 @@ const testimonials = [
 
 const projects = [
   {
-    name: "MacBookPro-redesign",
+    name: "The Symbiotic Chronicler",
     description:
-      "A visually engaging website that showcases a redesigned MacBook Pro with smooth animations and a realistic 3D model, offering users an interactive and immersive way to explore the product’s look and features.",
+      "Your personal AI assistant who can read and analyze your uploaded documents or images and generates a emotional summary reguarding the person based on he is alive or not and interactive chat session for users",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "three.js",
+        name: "Springboot",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Gemini API",
         color: "pink-text-gradient",
       },
+      {
+        name: "RAG",
+        color: "yellow-text-gradient",
+      },
+      {
+        name: "Vector Database",
+        color: "red-text-gradient",
+      },
     ],
-    image: macbookpro,
-    source_code_link: "https://github.com/gitswastik08/macbook_landingpage",
-    live_website_link: "https://macbookpro3d.netlify.app/",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80",
+    source_code_link: "https://github.com/DARSHANnaik38/The-Symbiotic-Chronicler.git"
   },
   {
-    name: "Falverra Redesign",
+    name: "SecureVault",
     description:
-      "A sleek and animated website redesign for Falverra, combining a clean layout with smooth transitions to deliver an engaging, modern browsing experience that highlights the brand’s visual identity and message.",
+      "A Blockchain powered immutable file storage system where the file is stored in the encrypted ipfs manner and it is impossible to delete the file once the user logged in and uploaded int heir profile",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Springboot",
         color: "pink-text-gradient",
       },
       {
-        name: "multi-page",
+        name: "Blockchain",
+        color: "green-text-gradient",
+      },
+      {
+        name: "IPFS",
         color: "green-text-gradient",
       },
     ],
-    image: falverra,
-    source_code_link: "https://github.com/gitswastik08/falverra-redesign",
-    live_website_link: "https://falverra-recode.netlify.app/",
+  image: "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=600&q=80", // Unsplash cybersecurity image
+    source_code_link: "https://github.com/DARSHANnaik38/secure-files-storage-using-blockchain.git"
   },
   {
-    name: "Trip Guide",
+    name: "AI powered resume analyzer and job recommandation tool",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A comprehensive resume analyzing tool and based on the OCR powered skill extraction , using the adzuna API for job recommendations.",
     tags: [
       {
-        name: "nextjs",
+        name: "reactjs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "Adzuna API",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "OpenAI API",
+        color: "green-text-gradient",
+      },
+      {
+        name: "springboot",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
+  image: falverra, // Resume analyzer: use falverra image for variety
     // github link ⬇️
-    source_code_link: "https://github.com/",
-    // project link ⬇️
-    live_website_link: "https://app.netlify.com/teams/gitswastik08/projects",
+    source_code_link: "https://github.com/DARSHANnaik38/Ai-resume-analyzer.git",
+    
   },
 ];
 
